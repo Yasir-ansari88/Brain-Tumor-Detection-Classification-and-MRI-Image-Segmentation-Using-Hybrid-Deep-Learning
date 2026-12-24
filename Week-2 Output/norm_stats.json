@@ -1,0 +1,8 @@
+{
+  "mean": 0.2238958328962326,
+  "std": 0.2329104547955734,
+  "img_size": 256,
+  "seed": 42,
+  "fit_on": "train split only",
+  "n_train_slices": 2084
+}
