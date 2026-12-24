@@ -1,0 +1,4 @@
+tumor_type,total_files,usable_files,patients,excluded
+glioma,1426,1426,89,0
+meningioma,708,708,82,0
+pituitary,930,930,62,0
