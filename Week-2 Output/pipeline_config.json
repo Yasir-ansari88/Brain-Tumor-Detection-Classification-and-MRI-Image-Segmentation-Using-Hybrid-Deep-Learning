@@ -1,0 +1,38 @@
+{
+  "seed": 42,
+  "img_size": 256,
+  "split": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "resize": {
+    "image": "bilinear",
+    "mask": "nearest"
+  },
+  "scale": "per-scan percentile clip [1, 99.5] -> [0,1]",
+  "normalization": {
+    "type": "z-score",
+    "mean": 0.2238958328962326,
+    "std": 0.2329104547955734,
+    "fit_on": "train only"
+  },
+  "augmentation_train_only": {
+    "hflip": 0.5,
+    "rotation_deg": [
+      -15,
+      15
+    ],
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "translate_frac": 0.05,
+    "brightness": 0.05,
+    "contrast": [
+      0.9,
+      1.1
+    ],
+    "gaussian_noise_std": 0.01
+  }
+}
